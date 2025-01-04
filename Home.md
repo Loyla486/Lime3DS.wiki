@@ -1,4 +1,4 @@
-**(Most pages originally written by @OpenSauce)**
+**(Most pages originally written by @OpenSauce04, except "Request for Switch homebrew build")**
 
 # Welcome to the Lime3DS wiki!
 This wiki contains information relevant to using Lime3DS.
