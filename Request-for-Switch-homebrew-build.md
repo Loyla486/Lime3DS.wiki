@@ -1,4 +1,4 @@
-(written by @erfansvsh)
+**(Originally written by @erfansvsh)**
 
 Hi there dear developer of Lime3DS,
 
