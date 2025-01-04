@@ -1,3 +1,4 @@
+(written by @erfansvsh)
 Hi there dear developer of Lime3DS,
 
 I’m a Nintendo Switch user and have been testing Lime3DS. So far, its performance is much better than Citra. However, I had to install Android and Linux on my Switch to use Lime3DS, whereas Citra has a RetroArch libretro core that runs directly on the Switch through RetroArch or Lakka.
